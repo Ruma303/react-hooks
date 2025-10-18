@@ -1,10 +1,10 @@
 import './App.css';
-import StateEffect from './Hooks/StateEffect';
+import StateComponent from './hooks/StateComponent';
 
 function App() {
     return (
         <div className="App">
-            <StateEffect />
+            <StateComponent />
         </div>
     );
 }
